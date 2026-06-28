@@ -1,0 +1,12 @@
+[
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "name": "willAddress", "type": "address" },
+      { "indexed": false, "name": "beneficiaries", "type": "address[]" },
+      { "indexed": true, "name": "cycleId", "type": "uint256" }
+    ],
+    "name": "WillScheduledIndexed",
+    "type": "event"
+  }
+]

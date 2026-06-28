@@ -1,0 +1,114 @@
+/* Root Theme */
+:root {
+    --bg-1: #020617;
+    --bg-2: #041f2b;
+    --bg-3: #0b3a3a;
+    --accent: #22d3ee;
+    --glow: rgba(34, 211, 238, 0.15);
+}
+
+/* Root Layout */
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background:
+        linear-gradient(135deg,
+            var(--bg-1),
+            var(--bg-2),
+            var(--bg-3));
+
+    background-size: 400% 400%;
+    animation: bgFlow 15s ease infinite;
+
+    font-family: "Inter", system-ui, sans-serif;
+
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Tech Grid Overlay */
+.app-layout::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+
+    background-size: 40px 40px;
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Main Content Area */
+.app-main {
+    flex: 1;
+    width: 100%;
+
+    padding: 3rem 5rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* Large Screens */
+@media (min-width: 1024px) {
+    .app-main {
+        padding: 4rem 7rem;
+    }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .app-main {
+        padding: 2rem 2rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .app-main {
+        padding: 1.2rem 1rem;
+    }
+}
+
+/* Smooth Page Transitions */
+.app-main>* {
+    animation: fadeSlide 0.6s ease;
+}
+
+/* Background Animation */
+@keyframes bgFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Page Entry */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

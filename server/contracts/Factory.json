@@ -1,0 +1,11 @@
+[
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "name": "owner", "type": "address" },
+      { "indexed": true, "name": "willAddress", "type": "address" }
+    ],
+    "name": "WillCreated",
+    "type": "event"
+  }
+]

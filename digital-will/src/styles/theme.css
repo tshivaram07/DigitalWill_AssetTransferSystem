@@ -1,0 +1,83 @@
+/* ================= GLOBAL THEME ================= */
+
+:root {
+    --bg-main: #031f1e;
+    --bg-secondary: #042f2e;
+
+    --card-bg: rgba(15, 23, 42, 0.7);
+    --card-border: rgba(255, 255, 255, 0.08);
+
+    --accent: #34f5c5;
+    --accent-dark: #0bbf9a;
+
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+
+    --danger: #ef4444;
+}
+
+/* Body Reset */
+body {
+    margin: 0;
+    background: linear-gradient(135deg,
+            #031f1e 0%,
+            #05373a 50%,
+            #0b6b68 100%);
+    color: var(--text-main);
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Card Style (All Pages) */
+.card-theme {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Buttons */
+.btn-theme {
+    background: linear-gradient(135deg,
+            var(--accent),
+            var(--accent-dark));
+    color: #022c22;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-theme:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(52, 245, 197, 0.6);
+}
+
+/* Inputs */
+.input-theme {
+    background: rgba(2, 44, 34, 0.6);
+    border: 1px solid rgba(52, 245, 197, 0.3);
+    color: var(--text-main);
+    border-radius: 10px;
+    padding: 0.7rem 1rem;
+}
+
+.input-theme:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(52, 245, 197, 0.25);
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+    color: var(--text-main);
+    letter-spacing: 0.5px;
+}
+
+/* Muted Text */
+.text-muted {
+    color: var(--text-muted);
+}
