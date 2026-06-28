@@ -1,0 +1,179 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "owner",
+						"type": "address"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "willAddress",
+						"type": "address"
+					}
+				],
+				"name": "WillCreated",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "allWills",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "createWill",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getAllWills",
+				"outputs": [
+					{
+						"internalType": "address[]",
+						"name": "",
+						"type": "address[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getMyWill",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "owner",
+						"type": "address"
+					}
+				],
+				"name": "getWillByOwner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "ownerToWill",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"createWill()": {
+					"details": "msg.sender becomes the OWNER of the deployed will"
+				}
+			},
+			"title": "Digital Will Factory",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {
+				"createWill()": {
+					"notice": "Deploy a new DigitalWill"
+				}
+			},
+			"notice": "Deploys one DigitalWill contract per owner",
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/WillFactory.sol": "DigitalWillFactory"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/WillFactory.sol": {
+			"keccak256": "0x32d07ceae5635fc12faff6b5e15c8198da059e91700df2307d17eda51d2c7bfe",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://22f21b445baa0eafe0440d776a9e456d3ee8eab2fa2afe9621ae6875cdaa5785",
+				"dweb:/ipfs/QmXmehuchwEdaHyuFHag5R8xb6RPRFcW2CFkMvuAmDcGU1"
+			]
+		},
+		"contracts/restart.sol": {
+			"keccak256": "0x6fdaa1b0b8a2d191f194084e05ad3d2ae58273b0ca3df3878b5ea546f5882921",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://28891790fd321bf4944f841e3dd7fdf4a9040a0cba912593a6f407e98d097995",
+				"dweb:/ipfs/QmTgJmEHAsgw7pvuUzMnmYLJEZ8MdUweaJFzJUf6ozMQF3"
+			]
+		}
+	},
+	"version": 1
+}
